@@ -176,7 +176,7 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:16px 0 32px
     <nav class="jump" role="tablist"><button class="tab is-active" data-tab="all" role="tab" aria-selected="true">전체</button><button class="tab" data-tab="weinstein" role="tab" aria-selected="false">와인스타인 스캐너 (30)</button><button class="tab" data-tab="launchpad" role="tab" aria-selected="false">Launch Pad 스캐너 (5)</button><button class="tab" data-tab="newhigh" role="tab" aria-selected="false">52주 신고가 돌파 (1)</button></nav>
   </header>
   <section class="scanner-section" id="weinstein" data-section="weinstein">
-  <h2>와인스타인 스캐너 <span class="count">신규 18건 · 재포착 12건 · 전체 30종목</span></h2>
+  <h2>와인스타인 스캐너 <span class="count">신규 30건 · 전체 30종목</span></h2>
   <div class="entry-rules"><div class="entry-head">이 전략의 진입 조건</div><ul><li><b>30주선 크로스오버</b> — 주봉 종가가 30주 이동평균을 <b>그 주에 처음</b> 넘을 것(직전 주까지는 아래에 있어야 하며, 이미 위에 있던 종목은 신호가 아닙니다)</li><li><b>거래량 급증</b> — 그 주의 <b>최고 일별</b> 거래량이 직전 20거래일 평균의 <b>2배 이상</b>일 것 (원서 조건 그대로: "일주일 동안의 최고 거래량이 지난달 평균 거래량보다 최소 2배")</li><li><b>맨스필드 RS ≥ 0</b> — 지수 대비 상대강도가 자기 52주 이동평균 위에 있을 것 (코스피 종목은 코스피, 코스닥은 코스닥, 미국은 S&P500 기준)</li></ul><details class="entry-detail"><summary>자세히 — 한계와 주의사항</summary><p>세 조건을 <b>모두</b> 만족해야 신호가 납니다. 순위는 거래량 배수 내림차순이고 상위 30종목만 표시합니다.</p><p><b>RS 게이트에는 예외가 있습니다.</b> RS를 계산할 수 없으면(상장 후 52주 미만 등) 게이트를 걸지 않고 통과시킵니다 — 현재 신호의 약 6%입니다. 2026-09-06 이전에는 이 값이 35%였습니다(백테스트용 지수를 8년치만 받아와 앞 3~4년의 RS가 통째로 비어 있었습니다).</p><p><b>성과 수치를 근거로 삼지 마세요.</b> 진입 조건을 전혀 바꾸지 않고 백테스트 기간만 ±7% 흔들어도 10년 CAGR이 7.75%~21.88%로 움직입니다(폭 14.1%p). 조건을 바꿔서 얻는 차이(11.4%p)보다 큽니다. 지금 조합은 '최선이라서'가 아니라 '바꿀 근거가 없어서' 유지하는 것입니다 — reports/weinstein_entry_rules_decision_log.md §5⑫.</p><p>이미 기각된 방향: 베이스 저항선 돌파, 원서②(3~4주 누적 거래량), 30주선 비하락, 주간 총거래량 기준. 근거는 같은 문서 §4에 있습니다.</p></details></div>
   <div class="cards"><article class="card">
   <header class="card-head">
@@ -285,7 +285,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>삼성에스디에스 <span class="ticker">(018260)</span></h3>
-    <span class="capture returning">28일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSPI</span>
   </header>
   <div class="industry">컴퓨터 프로그래밍, 시스템 통합 및 관리업</div>
@@ -363,7 +363,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>에프에스티 <span class="ticker">(036810)</span></h3>
-    <span class="capture returning">63일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">전자부품 제조업</div>
@@ -415,7 +415,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>우리로 <span class="ticker">(046970)</span></h3>
-    <span class="capture returning">84일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">기타 전문 도매업</div>
@@ -519,7 +519,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>빛과전자 <span class="ticker">(069540)</span></h3>
-    <span class="capture returning">84일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">통신 및 방송 장비 제조업</div>
@@ -649,7 +649,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>드림시큐리티 <span class="ticker">(203650)</span></h3>
-    <span class="capture returning">84일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">소프트웨어 개발 및 공급업</div>
@@ -727,7 +727,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>네오셈 <span class="ticker">(253590)</span></h3>
-    <span class="capture returning">63일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">특수 목적용 기계 제조업</div>
@@ -779,7 +779,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>자이에스앤디 <span class="ticker">(317400)</span></h3>
-    <span class="capture returning">28일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSPI</span>
   </header>
   <div class="industry">부동산 임대 및 공급업</div>
@@ -805,7 +805,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>알멕 <span class="ticker">(354320)</span></h3>
-    <span class="capture returning">57일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">1차 비철금속 제조업</div>
@@ -831,7 +831,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>엑스게이트 <span class="ticker">(356680)</span></h3>
-    <span class="capture returning">84일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">소프트웨어 개발 및 공급업</div>
@@ -857,7 +857,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>티이엠씨 <span class="ticker">(425040)</span></h3>
-    <span class="capture returning">72일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">기초 화학물질 제조업</div>
@@ -883,7 +883,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>피아이이 <span class="ticker">(452450)</span></h3>
-    <span class="capture returning">84일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">특수 목적용 기계 제조업</div>
@@ -909,7 +909,7 @@ scanner: weinstein
 </article><article class="card">
   <header class="card-head">
     <h3>아이씨티케이 <span class="ticker">(456010)</span></h3>
-    <span class="capture returning">77일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">KOSDAQ</span>
   </header>
   <div class="industry">반도체 제조업</div>
