@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>2026-12-04 스캔 리포트</title>
+<title>2026-12-21 스캔 리포트</title>
 <style>
 :root{--bg:#f7f7f8;--panel:#fff;--text:#1a1a1a;--muted:#6b7280;--border:#e5e7eb;
 --accent:#2563eb;--good:#16a34a;--good-bg:#dcfce7;--fair:#ca8a04;--fair-bg:#fef9c3;
@@ -171,13 +171,32 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:16px 0 32px
 <body>
 <div class="wrap">
   <header class="page-head">
-    <h1>2026-12-04 스캔 리포트</h1>
+    <h1>2026-12-21 스캔 리포트</h1>
     <div class="subtitle">주식 스크리너 · 매일 자동 생성 · <a class="pdf-link" href="https://jiksooshin-dotcom.github.io/stock-scanner-reports/chart_pattern_reference.pdf" target="_blank" rel="noopener">📄 차트 패턴 판정 참고서(PDF)</a></div>
-    <nav class="jump" role="tablist"><button class="tab is-active" data-tab="all" role="tab" aria-selected="true">전체</button><button class="tab" data-tab="weinstein" role="tab" aria-selected="false">와인스타인 스캐너 (0)</button><button class="tab" data-tab="launchpad" role="tab" aria-selected="false">Launch Pad 스캐너 (0)</button><button class="tab" data-tab="newhigh" role="tab" aria-selected="false">52주 신고가 돌파 (0)</button></nav>
+    <nav class="jump" role="tablist"><button class="tab is-active" data-tab="all" role="tab" aria-selected="true">전체</button><button class="tab" data-tab="launchpad" role="tab" aria-selected="false">Launch Pad 스캐너 (0)</button><button class="tab" data-tab="newhigh" role="tab" aria-selected="false">52주 신고가 돌파 (0)</button></nav>
   </header>
-  <section class="scanner-section" id="weinstein" data-section="weinstein"><h2>와인스타인 스캐너</h2><p class="error">⚠️ 실행 실패: 미국 ETF 목록 조회 실패(ETF 제외 불가): No objects to concatenate</p></section><section class="scanner-section" id="launchpad" data-section="launchpad"><h2>Launch Pad 스캐너</h2><p class="error">⚠️ 실행 실패: 미국 ETF 목록 조회 실패(ETF 제외 불가): No objects to concatenate</p></section><section class="scanner-section" id="newhigh" data-section="newhigh"><h2>52주 신고가 돌파</h2><p class="error">⚠️ 실행 실패: 미국 ETF 목록 조회 실패(ETF 제외 불가): No objects to concatenate</p></section>
+  <section class="scanner-section" id="launchpad" data-section="launchpad">
+  <h2>Launch Pad 스캐너 <span class="count">신규 0건 · 전체 0종목</span></h2>
+  <div class="entry-rules"><div class="entry-head">이 전략의 진입 조건</div><ul><li><b>SMA 정배열 성립</b> — 20일선 &gt; 50일선 &gt; 120일선 순서가 <b>오늘</b> 성립할 것</li><li><b>정배열이 최근에 시작</b> — 그 정배열이 시작된 지 10거래일 이내일 것 (이미 오래 정배열이던 종목은 제외 — '막 시작한 것'만 잡습니다)</li></ul><details class="entry-detail"><summary>자세히 — 한계와 주의사항</summary><p>이 두 조건이 게이트 전부입니다. 나머지(거래량·모멘텀)는 <b>순위를 매기는 점수</b>일 뿐 통과 여부를 가르지 않습니다.</p><p>점수 = 신선도 + 거래량배수 + 모멘텀
+· 신선도: 정배열이 시작된 지 얼마나 됐는지 (오늘 막 시작 = 1.0)
+· 거래량배수: 오늘 거래량 ÷ 최근 평균 거래량 (최대 3배)
+· 모멘텀: 정배열 시작일 종가 대비 오늘 종가 상승률 ÷ 10 (하락 중이면 0)</p><p>52주 신고가 스캐너와 목적이 반대입니다 — 그쪽은 이미 오래 오른 리더주를 계속 잡고, 이쪽은 <b>이제 막 추세가 만들어진</b> 종목만 잡습니다.</p><p>백테스트 파라미터(손절 −8%, 익절 +24% 등)는 52주 신고가 스캐너에서 그대로 가져온 값이고 <b>Launch Pad 자체 데이터로 재튜닝한 적이 없습니다</b>.</p></details></div>
+  <div class="cards"><p class="muted-text">오늘 카드로 표시할 종목 없음</p></div>
+  <details class="full-results">
+    <summary>전체 0종목 결과 보기 <a href="assets/2026-12-21/launchpad.csv" class="csv-link" onclick="event.stopPropagation()">CSV 다운로드</a></summary>
+    <p class='muted-text'>결과 없음</p>
+  </details>
+</section><section class="scanner-section" id="newhigh" data-section="newhigh">
+  <h2>52주 신고가 돌파 <span class="count">신규 0건 · 전체 0종목</span></h2>
+  <div class="entry-rules"><div class="entry-head">이 전략의 진입 조건</div><ul><li><b>52주 신고가 근접·돌파</b> — 종가가 최근 252거래일(≈1년) 최고가의 '근접 허용폭' 이내일 것 (기본 설정은 하한 0% = 신고가 이상)</li><li><b>장기 추세 확인</b> — 종가가 200일 이동평균 위에 있고, 그 이동평균 자체도 상승 중일 것 (이미 꺾인 종목의 일시 반등을 걸러냅니다)</li><li><b>과열 하드컷</b> — 최근 5거래일 상승률이 40% 이상이면 제외 (급등 직후 고점을 잡는 것을 막습니다)</li></ul><details class="entry-detail"><summary>자세히 — 한계와 주의사항</summary><p>George &amp; Hwang(2004) &lt;The 52-Week High and Momentum Investing&gt;의 앵커링 이론에 근거합니다 — 투자자가 52주 최고가를 심리적 기준가로 삼아 그 근처에서 매수를 주저하는 편향이 풀리며 추가 상승이 이어진다는 것입니다.</p><p><b>의도적으로 '신선도'는 조건에 넣지 않았습니다.</b> 이미 오래 상승 중인 리더주도 계속 포착하는 것이 이 스캐너의 목적입니다(신선도에 집중하는 쪽은 Launch Pad).</p><p><b>⚠️ 이 전략은 11년 검증에서 코스피를 이기지 못했습니다.</b> CAGR 7.19% · MDD −85.6% (코스피 매수후보유 10.77% · −43.9%). reports/vs_kospi.md의 결론은 "쓸 수 있는 우위가 없다"입니다. 그럼에도 발행하는 것은 신호 자체를 참고 자료로 쓰기 위해서지, 성과가 검증돼서가 아닙니다.</p><p>예전 설명에 나오던 +261.22% 같은 수치는 <b>당일 종가 매수</b>를 가정한 값이라 실현 불가능합니다(종가는 장 마감에 확정됩니다). 지금 백테스트는 신호 다음 거래일 시가로 체결합니다.</p></details></div>
+  <div class="cards"><p class="muted-text">오늘 카드로 표시할 종목 없음</p></div>
+  <details class="full-results">
+    <summary>전체 0종목 결과 보기 <a href="assets/2026-12-21/newhigh.csv" class="csv-link" onclick="event.stopPropagation()">CSV 다운로드</a></summary>
+    <p class='muted-text'>결과 없음</p>
+  </details>
+</section>
   <details class="watchlist-summary">
-  <summary>지금 담긴 관심종목 31종목 <a href="https://jiksooshin-dotcom.github.io/stock-scanner-reports/reports/watchlist/2026-12-04.html" onclick="event.stopPropagation()">다이제스트 열기</a></summary>
+  <summary>지금 담긴 관심종목 31종목 <a href="https://jiksooshin-dotcom.github.io/stock-scanner-reports/reports/watchlist/2026-12-21.html" onclick="event.stopPropagation()">다이제스트 열기</a></summary>
   <div class="table-wrap"><table><thead><tr><th>종목</th><th>티커</th><th>시장</th><th>담은 경로</th><th>담은 날짜</th><th>이유</th></tr></thead>
   <tbody><tr><td>Exponent, Inc.</td><td>EXPO</td><td>NASDAQ</td><td>newhigh</td><td>2026-11-25</td><td>역헤드앤숄더</td></tr><tr><td>Broadridge Financial Solutions</td><td>BR</td><td>NASDAQ</td><td>launchpad</td><td>2026-11-10</td><td>역헤드앤숄더</td></tr><tr><td>애브비</td><td>ABBV</td><td>NYSE</td><td>newhigh</td><td>2026-10-09</td><td>컵위드핸들</td></tr><tr><td>Ametek</td><td>AME</td><td>NASDAQ</td><td>launchpad</td><td>2026-10-09</td><td>컵위드핸들</td></tr><tr><td>코리아써키트</td><td>007810</td><td>KOSPI</td><td>weinstein</td><td>2026-10-05</td><td>이미 보유 중</td></tr><tr><td>Arrow Electronics</td><td>ARW</td><td>NASDAQ</td><td>newhigh</td><td>2026-10-03</td><td>신고가 돌파 + 거래량 확인</td></tr><tr><td>NetApp</td><td>NTAP</td><td>NASDAQ</td><td>newhigh</td><td>2026-10-03</td><td>신고가 돌파 + 거래량 확인</td></tr><tr><td>워너 브로스 디스커버리</td><td>WBD</td><td>NASDAQ</td><td>newhigh</td><td>2026-10-02</td><td>신고가 돌파 + 거래량 확인, 컵위드핸들</td></tr><tr><td>SK케미칼</td><td>285130</td><td>KOSPI</td><td>launchpad</td><td>2026-10-01</td><td>컵위드핸들, 매수 검토 중</td></tr><tr><td>피에스케이</td><td>319660</td><td>KOSDAQ</td><td>launchpad</td><td>2026-10-01</td><td>정배열 막 시작(신선도 높음)</td></tr><tr><td>메타 플랫폼스(페이스북)</td><td>META</td><td>NASDAQ</td><td>launchpad</td><td>2026-09-30</td><td>이중바닥, 진입 시점 대기</td></tr><tr><td>Mettler Toledo</td><td>MTD</td><td>NASDAQ</td><td>launchpad</td><td>2026-09-30</td><td>역헤드앤숄더, 진입 시점 대기</td></tr><tr><td>Bruker</td><td>BRKR</td><td>NASDAQ</td><td>launchpad</td><td>2026-09-26</td><td>컵위드핸들</td></tr><tr><td>써모 피셔 사이언티픽</td><td>TMO</td><td>NYSE</td><td>newhigh</td><td>2026-09-18</td><td>컵위드핸들, 이중바닥, 장기 관찰</td></tr><tr><td>Chord Energy</td><td>CHRD</td><td>NASDAQ</td><td>launchpad</td><td>2026-09-13</td><td>진입 시점 대기</td></tr><tr><td>nVent Electric plc</td><td>NVT</td><td>NASDAQ</td><td>launchpad</td><td>2026-09-10</td><td>거래량 동반 상승</td></tr><tr><td>발레로 에너지</td><td>VLO</td><td>NASDAQ</td><td>newhigh</td><td>2026-09-10</td><td>장기 관찰</td></tr><tr><td>Marathon Petroleum Corporation</td><td>MPC</td><td>NYSE</td><td>manual</td><td>2026-09-10</td><td></td></tr><tr><td>Atlassian Corp</td><td>TEAM</td><td>NASDAQ</td><td>manual</td><td>2026-09-10</td><td></td></tr><tr><td>아스플로</td><td>159010</td><td>KOSDAQ</td><td>manual</td><td>2026-09-10</td><td></td></tr><tr><td>엑시콘</td><td>092870</td><td>KOSDAQ</td><td>manual</td><td>2026-09-10</td><td></td></tr><tr><td>컴투스</td><td>078340</td><td>KOSDAQ</td><td>launchpad</td><td>2026-09-10</td><td>거래량 동반 상승</td></tr><tr><td>SK이노베이션</td><td>096770</td><td>KOSPI</td><td>weinstein</td><td>2026-09-04</td><td></td></tr><tr><td>디어</td><td>DE</td><td>NYSE</td><td>newhigh</td><td>2026-09-02</td><td></td></tr><tr><td>슈피겐코리아</td><td>192440</td><td>KOSDAQ</td><td>launchpad</td><td>2026-08-31</td><td></td></tr><tr><td>토론토 도미니언 뱅크</td><td>TD</td><td>NYSE</td><td>launchpad</td><td>2026-08-28</td><td></td></tr><tr><td>Quest Diagnostics</td><td>DGX</td><td>NASDAQ</td><td>newhigh</td><td>2026-08-28</td><td></td></tr><tr><td>포티넷</td><td>FTNT</td><td>NASDAQ</td><td>newhigh</td><td>2026-08-28</td><td></td></tr><tr><td>Labcorp</td><td>LH</td><td>NASDAQ</td><td>newhigh</td><td>2026-08-28</td><td></td></tr><tr><td>KB금융</td><td>105560</td><td>KOSPI</td><td>launchpad</td><td>2026-08-27</td><td></td></tr><tr><td>뱅크 오브 노바스코샤</td><td>BNS</td><td>NASDAQ</td><td>newhigh</td><td>2026-08-27</td><td></td></tr></tbody></table></div>
 </details>
