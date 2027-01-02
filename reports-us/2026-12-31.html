@@ -173,10 +173,18 @@ footer{color:var(--muted);font-size:.78rem;text-align:center;padding:16px 0 32px
   <header class="page-head">
     <h1>2026-12-31 스캔 리포트</h1>
     <div class="subtitle">주식 스크리너 · 매일 자동 생성 · <a class="pdf-link" href="https://jiksooshin-dotcom.github.io/stock-scanner-reports/chart_pattern_reference.pdf" target="_blank" rel="noopener">📄 차트 패턴 판정 참고서(PDF)</a></div>
-    <nav class="jump" role="tablist"><button class="tab is-active" data-tab="all" role="tab" aria-selected="true">전체</button><button class="tab" data-tab="launchpad" role="tab" aria-selected="false">Launch Pad 스캐너 (26)</button><button class="tab" data-tab="newhigh" role="tab" aria-selected="false">52주 신고가 돌파 (0)</button></nav>
+    <nav class="jump" role="tablist"><button class="tab is-active" data-tab="all" role="tab" aria-selected="true">전체</button><button class="tab" data-tab="weinstein" role="tab" aria-selected="false">와인스타인 스캐너 (0)</button><button class="tab" data-tab="launchpad" role="tab" aria-selected="false">Launch Pad 스캐너 (26)</button><button class="tab" data-tab="newhigh" role="tab" aria-selected="false">52주 신고가 돌파 (0)</button></nav>
   </header>
-  <section class="scanner-section" id="launchpad" data-section="launchpad">
-  <h2>Launch Pad 스캐너 <span class="count">신규 24건 · 재포착 2건 · 전체 50종목</span></h2>
+  <section class="scanner-section" id="weinstein" data-section="weinstein">
+  <h2>와인스타인 스캐너 <span class="count">신규 0건 · 전체 0종목</span></h2>
+  <div class="entry-rules"><div class="entry-head">이 전략의 진입 조건</div><ul><li><b>30주선 크로스오버</b> — 주봉 종가가 30주 이동평균을 <b>그 주에 처음</b> 넘을 것(직전 주까지는 아래에 있어야 하며, 이미 위에 있던 종목은 신호가 아닙니다)</li><li><b>거래량 급증</b> — 그 주의 <b>최고 일별</b> 거래량이 직전 20거래일 평균의 <b>2배 이상</b>일 것 (원서 조건 그대로: "일주일 동안의 최고 거래량이 지난달 평균 거래량보다 최소 2배")</li><li><b>맨스필드 RS ≥ 0</b> — 지수 대비 상대강도가 자기 52주 이동평균 위에 있을 것 (코스피 종목은 코스피, 코스닥은 코스닥, 미국은 S&P500 기준)</li></ul><details class="entry-detail"><summary>자세히 — 한계와 주의사항</summary><p>세 조건을 <b>모두</b> 만족해야 신호가 납니다. 순위는 거래량 배수 내림차순이고 상위 30종목만 표시합니다.</p><p><b>RS 게이트에는 예외가 있습니다.</b> RS를 계산할 수 없으면(상장 후 52주 미만 등) 게이트를 걸지 않고 통과시킵니다 — 현재 신호의 약 6%입니다. 2026-09-06 이전에는 이 값이 35%였습니다(백테스트용 지수를 8년치만 받아와 앞 3~4년의 RS가 통째로 비어 있었습니다).</p><p><b>성과 수치를 근거로 삼지 마세요.</b> 진입 조건을 전혀 바꾸지 않고 백테스트 기간만 ±7% 흔들어도 10년 CAGR이 7.75%~21.88%로 움직입니다(폭 14.1%p). 조건을 바꿔서 얻는 차이(11.4%p)보다 큽니다. 지금 조합은 '최선이라서'가 아니라 '바꿀 근거가 없어서' 유지하는 것입니다 — reports/weinstein_entry_rules_decision_log.md §5⑫.</p><p>이미 기각된 방향: 베이스 저항선 돌파, 원서②(3~4주 누적 거래량), 30주선 비하락, 주간 총거래량 기준. 근거는 같은 문서 §4에 있습니다.</p></details></div>
+  <div class="cards"><p class="muted-text">오늘 카드로 표시할 종목 없음</p></div>
+  <details class="full-results">
+    <summary>전체 0종목 결과 보기 <a href="assets/2026-12-31/weinstein.csv" class="csv-link" onclick="event.stopPropagation()">CSV 다운로드</a></summary>
+    <p class='muted-text'>결과 없음</p>
+  </details>
+</section><section class="scanner-section" id="launchpad" data-section="launchpad">
+  <h2>Launch Pad 스캐너 <span class="count">신규 26건 · 전체 50종목</span></h2>
   <div class="entry-rules"><div class="entry-head">이 전략의 진입 조건</div><ul><li><b>SMA 정배열 성립</b> — 20일선 &gt; 50일선 &gt; 120일선 순서가 <b>오늘</b> 성립할 것</li><li><b>정배열이 최근에 시작</b> — 그 정배열이 시작된 지 10거래일 이내일 것 (이미 오래 정배열이던 종목은 제외 — '막 시작한 것'만 잡습니다)</li></ul><details class="entry-detail"><summary>자세히 — 한계와 주의사항</summary><p>이 두 조건이 게이트 전부입니다. 나머지(거래량·모멘텀)는 <b>순위를 매기는 점수</b>일 뿐 통과 여부를 가르지 않습니다.</p><p>점수 = 신선도 + 거래량배수 + 모멘텀
 · 신선도: 정배열이 시작된 지 얼마나 됐는지 (오늘 막 시작 = 1.0)
 · 거래량배수: 오늘 거래량 ÷ 최근 평균 거래량 (최대 3배)
@@ -678,7 +686,7 @@ scanner: launchpad
 </article><article class="card">
   <header class="card-head">
     <h3>Repligen <span class="ticker">(RGEN)</span></h3>
-    <span class="capture returning">52일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">NASDAQ</span>
   </header>
   <div class="industry">Health Care</div>
@@ -834,7 +842,7 @@ scanner: launchpad
 </article><article class="card">
   <header class="card-head">
     <h3>버라이존 커뮤니케이션스 <span class="ticker">(VZ)</span></h3>
-    <span class="capture returning">107일전 포착</span>
+    <span class="capture new">신규</span>
     <span class="market">NYSE</span>
   </header>
   <div class="industry">Communication Services</div>
